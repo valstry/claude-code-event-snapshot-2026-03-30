@@ -1,0 +1,8 @@
+﻿{
+    "backup_fork_main_sha":  "66ab4ae6e022a5f0d6537a10771815052957c784",
+    "upstream_main_sha":  "a50a91999b671e707cebad39542eade7154a00fa",
+    "backup_fork_repo":  "valstry/claude-code",
+    "sha_match":  false,
+    "checked_at_utc":  "2026-04-02T11:41:46Z",
+    "upstream_repo":  "anthropics/claude-code"
+}
